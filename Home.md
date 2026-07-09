@@ -13,6 +13,14 @@ ejercicios.
 5. **[Cómo usar el proyecto](Cómo-usar-el-proyecto)** — la ruta de ejercicios 00 → 06.
 6. **[Glosario y recursos](Glosario-y-recursos)** — términos y enlaces oficiales.
 
+## 🔧 Guías prácticas (How-To)
+¿Manos a la obra? Estas guías te llevan paso a paso:
+1. **[Requisitos e instalación](How-To-Requisitos-e-instalación)** — instala toolchain, Docker, Arduino y herramientas.
+2. **[Compilar el firmware LR1110](How-To-Compilar-el-firmware)** — builds de los ejercicios 01–04.
+3. **[Flashear y ver la serie](How-To-Flashear-y-ver-la-serie)** — grabar la Nucleo y leer la traza.
+4. **[Compilar el TTGO en Arduino](How-To-Compilar-el-TTGO-en-Arduino)** — ejercicios 05–06 (ESP32).
+5. **[Provisionar en ChirpStack](How-To-Provisionar-en-ChirpStack)** — registrar y consumir por API.
+
 ## ¿Qué vas a lograr?
 - Unir un dispositivo a una red LoRaWAN (**join OTAA**) y ver sus tramas.
 - Enviar datos de un **sensor BMP280** (temperatura y presión) por radio.
