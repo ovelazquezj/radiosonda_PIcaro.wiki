@@ -21,8 +21,14 @@ ejercicios.
 - Modificar el firmware y **compilar tus propios binarios**.
 
 ## Atribución
-El proyecto deriva de **LoRa Basics Modem (SWL2001)** de **Semtech** — repo original:
-<https://github.com/Lora-net/SWL2001>. Licencia **Clear BSD**. Este material es una capa
-**educativa** encima de ese trabajo.
+Este proyecto es un **fork / obra derivada no oficial** de **LoRa Basics Modem (SWL2001)** de
+**Semtech Corporation** — repo original: <https://github.com/Lora-net/SWL2001>. Copyright © Semtech
+Corporation; licencia **Clear BSD** (conservada intacta). Este material es una capa **educativa**
+encima de ese trabajo.
+
+> **No es un producto de Semtech** y **no está afiliado a, patrocinado por ni respaldado por
+> Semtech.** *LoRa®* y *LoRaWAN®* son marcas de Semtech / LoRa Alliance®, usadas aquí solo de forma
+> nominativa con fines educativos. Detalles en el archivo
+> [`NOTICE`](https://github.com/ovelazquezj/radiosonda_PIcaro/blob/master/NOTICE) del repositorio.
 
 > ¿Listo? Empieza por **[¿Qué es LoRa?](Qué-es-LoRa)** 🚀
